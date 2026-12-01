@@ -68,6 +68,26 @@
               "file": "./assets/uploads/Project--Double_Bracket_Flow/[Slides]_Double_Bracket_Flow.pdf"
             }
           ]
+        },
+        {
+          "title": "Undergraduate Research: Three Languages of Quantum Mechanics: a Mathematical Tour",
+          "period": "Sep 2025 - Jul 2026",
+          "level": "1",
+          "organization": "Undergraduate Research Experience on Campus (URECA)",
+          "attachments": [
+            {
+              "label": "[Report] Three Languages of Quantum Mechanics",
+              "file": "./assets/uploads/Projects--Quantum_Mechanics_from_First_Principle_and_Second_Quantization/[Report]QM.pdf"
+            },
+            {
+              "label": "[Report] Second Quantization",
+              "file": "./assets/uploads/Projects--Quantum_Mechanics_from_First_Principle_and_Second_Quantization/[Report]Second_Quantization.pdf"
+            },
+            {
+              "label": "[Poster] Second Quantization",
+              "file": "./assets/uploads/Projects--Quantum_Mechanics_from_First_Principle_and_Second_Quantization/[Poster]Second_Quantization.pdf"
+            }
+          ]
         }
       ]
     }
