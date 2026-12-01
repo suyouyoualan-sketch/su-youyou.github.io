@@ -18,12 +18,6 @@
     "I also love playing the piano and fencing.",
     "I have two very cute parrots back in my home in China."
   ],
-  "links": [
-    {
-      "label": "GitHub",
-      "url": "https://github.com/suyouyoualan-sketch"
-    }
-  ],
   "pages": [
     {
       "slug": "education",
@@ -31,20 +25,23 @@
       "layout": "timeline",
       "entries": [
         {
-          "period": "2024 - Current",
           "title": "BSc. in Physics and Mathematics",
+          "period": "2024 - Current",
+          "level": "2",
           "organization": "NTU Singapore",
           "description": "I studied in Mechanical Engineering for one semester and then transferred to Physics and Mathematics."
         },
         {
-          "period": "2027 spring (upcoming)",
           "title": "Bsc. in Mathematics (Exchange)",
+          "period": "2027 spring (upcoming)",
+          "level": "1",
           "organization": "ETH Zurich",
           "description": "I am going to spend an amazing spring in Zurich to study in the mathematics department."
         },
         {
-          "period": "2021 - 2024",
           "title": "High school diploma",
+          "period": "2021 - 2024",
+          "level": "1",
           "organization": "上海市延安中学",
           "description": "One of the top high schools in Shanghai. I have very happy three years studying there and made some very good friends."
         }
@@ -76,6 +73,12 @@
           ]
         }
       ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/suyouyoualan-sketch"
     }
   ]
 }
