@@ -18,42 +18,64 @@
     "I also love playing the piano and fencing.",
     "I have two very cute parrots back in my home in China."
   ],
-  "projects": [
-    {
-      "title": "[Report] Course Project: Double Bracket Flow",
-      "period": "Nov 2026",
-      "file": "./assets/uploads/Project--Double_Bracket_Flow/[Report]_Double_Bracket_Flow.pdf"
-    },
-    {
-      "title": "[Slides] Course Project: Double Bracket Flow",
-      "period": "Nov 2026",
-      "file": "./assets/uploads/Project--Double_Bracket_Flow/[Slides]_Double_Bracket_Flow.pdf"
-    }
-  ],
-  "education": [
-    {
-      "period": "2024 - Current",
-      "title": "BSc. in Physics and Mathematics",
-      "organization": "NTU Singapore",
-      "description": "I studied in Mechanical Engineering for one semester and then transferred to Physics and Mathematics."
-    },
-    {
-      "period": "2027 spring (upcoming)",
-      "title": "Bsc. in Mathematics (Exchange)",
-      "organization": "ETH Zurich",
-      "description": "I am going to spend an amazing spring in Zurich to study in the mathematics department."
-    },
-    {
-      "period": "2021 - 2024",
-      "title": "High school diploma",
-      "organization": "上海市延安中学",
-      "description": "One of the top high schools in Shanghai. I have very happy three years studying there and made some very good friends."
-    }
-  ],
   "links": [
     {
       "label": "GitHub",
       "url": "https://github.com/suyouyoualan-sketch"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "education",
+      "title": "Education",
+      "layout": "timeline",
+      "entries": [
+        {
+          "period": "2024 - Current",
+          "title": "BSc. in Physics and Mathematics",
+          "organization": "NTU Singapore",
+          "description": "I studied in Mechanical Engineering for one semester and then transferred to Physics and Mathematics."
+        },
+        {
+          "period": "2027 spring (upcoming)",
+          "title": "Bsc. in Mathematics (Exchange)",
+          "organization": "ETH Zurich",
+          "description": "I am going to spend an amazing spring in Zurich to study in the mathematics department."
+        },
+        {
+          "period": "2021 - 2024",
+          "title": "High school diploma",
+          "organization": "上海市延安中学",
+          "description": "One of the top high schools in Shanghai. I have very happy three years studying there and made some very good friends."
+        }
+      ]
+    },
+    {
+      "slug": "projects",
+      "title": "Projects",
+      "layout": "timeline",
+      "entries": [
+        {
+          "title": "[Report] Course Project: Double Bracket Flow",
+          "period": "Nov 2026",
+          "attachments": [
+            {
+              "label": "Project file",
+              "file": "./assets/uploads/Project--Double_Bracket_Flow/[Report]_Double_Bracket_Flow.pdf"
+            }
+          ]
+        },
+        {
+          "title": "[Slides] Course Project: Double Bracket Flow",
+          "period": "Nov 2026",
+          "attachments": [
+            {
+              "label": "Project file",
+              "file": "./assets/uploads/Project--Double_Bracket_Flow/[Slides]_Double_Bracket_Flow.pdf"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

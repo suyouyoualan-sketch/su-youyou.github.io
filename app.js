@@ -90,55 +90,59 @@ const renderHome = (content) => {
   }
 };
 
-const renderEducation = (content) => {
-  const list = document.getElementById("education-list");
-  const records = (content.education || []).filter((item) => hasText(item.title));
-  if (!records.length) {
-    list.append(emptyState("Education details will be added here."));
+const pageHref = (slug) => {
+  if (slug === "education" || slug === "projects") return `./${slug}.html`;
+  return `./page.html?page=${encodeURIComponent(slug)}`;
+};
+
+const renderAttachments = (container, attachments) => {
+  const links = document.createElement("div");
+  links.className = "record-links";
+  (attachments || []).forEach(({ label, file }) => {
+    if (hasText(label) && hasText(file)) links.append(link(label, file));
+  });
+  if (links.children.length) container.append(links);
+};
+
+const renderSubpage = (page, profileName) => {
+  const heading = document.getElementById("page-title");
+  if (!page) {
+    heading.textContent = "Page not found";
+    document.title = `Page not found · ${profileName}`;
     return;
   }
 
-  records.forEach((item) => {
+  heading.textContent = page.title;
+  document.title = `${page.title} · ${profileName}`;
+  renderAttachments(document.getElementById("page-attachments"), page.attachments);
+
+  const list = document.getElementById("page-entries");
+  const timeline = page.layout === "timeline";
+  (page.entries || []).filter((item) => hasText(item.title)).forEach((item) => {
     const article = document.createElement("article");
-    article.className = "record";
-    const period = document.createElement("div");
-    period.className = "record-period";
-    period.textContent = item.period || "";
     const body = document.createElement("div");
-    const title = document.createElement("h2");
-    title.textContent = item.title;
+    if (timeline) {
+      article.className = "record";
+      const period = document.createElement("div");
+      period.className = "record-period";
+      period.textContent = item.period || "";
+      article.append(period);
+    } else {
+      article.className = "heading-entry";
+    }
+
+    const level = String(item.level);
+    const tag = timeline || !["1", "2", "3"].includes(level) ? "h2" : `h${level}`;
+    const title = document.createElement(tag);
+    title.append(hasText(item.url) ? link(item.title, item.url) : document.createTextNode(item.title));
     body.append(title);
     if (hasText(item.organization)) body.append(paragraph(item.organization, "record-meta"));
     if (hasText(item.description)) body.append(paragraph(item.description, "record-description"));
-    article.append(period, body);
-    list.append(article);
-  });
-};
 
-const renderProjects = (content) => {
-  const list = document.getElementById("project-list");
-  const records = (content.projects || []).filter((item) => hasText(item.title));
-  if (!records.length) {
-    list.append(emptyState("Project details will be added here."));
-    return;
-  }
-
-  records.forEach((item) => {
-    const article = document.createElement("article");
-    article.className = "record";
-    const period = document.createElement("div");
-    period.className = "record-period";
-    period.textContent = item.period || "";
-    const body = document.createElement("div");
-    const title = document.createElement("h2");
-    title.append(hasText(item.url) ? link(item.title, item.url) : document.createTextNode(item.title));
-    body.append(title);
-    if (hasText(item.description)) body.append(paragraph(item.description, "record-description"));
-
-    const links = document.createElement("div");
-    links.className = "record-links";
-    if (hasText(item.file)) links.append(link("Project file", item.file));
-    if (links.children.length) body.append(links);
+    const attachments = item.attachments || [];
+    renderAttachments(body, hasText(item.file)
+      ? [{ label: "Project file", file: item.file }, ...attachments]
+      : attachments);
 
     if (hasText(item.image)) {
       const image = document.createElement("img");
@@ -148,51 +152,37 @@ const renderProjects = (content) => {
       image.loading = "lazy";
       body.append(image);
     }
-    article.append(period, body);
+    article.append(body);
     list.append(article);
   });
-};
-
-const renderResearch = (content) => {
-  const interests = document.getElementById("research-interests");
-  (content.researchInterests || []).forEach((item) => {
-    if (!hasText(item.name)) return;
-    const listItem = document.createElement("li");
-    listItem.textContent = item.name;
-    interests.append(listItem);
-  });
-  if (!interests.children.length) interests.replaceWith(emptyState("Research interests will be added here."));
-
-  const publications = document.getElementById("publication-list");
-  (content.publications || []).forEach((item) => {
-    if (!hasText(item.title)) return;
-    const listItem = document.createElement("li");
-    const title = document.createElement("div");
-    title.className = "publication-title";
-    title.append(hasText(item.url) ? link(item.title, item.url) : document.createTextNode(item.title));
-    listItem.append(title);
-
-    const metadata = [item.authors, item.venue, item.year].filter(hasText).join(" · ");
-    if (metadata) listItem.append(paragraph(metadata, "publication-meta"));
-    if (hasText(item.summary)) listItem.append(paragraph(item.summary, "publication-summary"));
-    if (hasText(item.pdf)) {
-      const links = document.createElement("div");
-      links.className = "record-links";
-      links.append(link("PDF", item.pdf));
-      listItem.append(links);
-    }
-    publications.append(listItem);
-  });
-  if (!publications.children.length) publications.replaceWith(emptyState("Publications will be added here."));
 };
 
 const render = (content) => {
   setCommonContent(content);
   const page = document.body.dataset.page;
+  const slug = page === "custom" ? new URLSearchParams(location.search).get("page") : page;
+  const pages = new Map();
+  const records = content.pages ?? [
+    { slug: "education", title: "Education", layout: "timeline", entries: content.education },
+    { slug: "projects", title: "Projects", layout: "timeline", entries: content.projects },
+  ];
+  records.forEach((item) => {
+    if (hasText(item.title) && hasText(item.slug) && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(item.slug) && !pages.has(item.slug)) {
+      pages.set(item.slug, item);
+    }
+  });
+
+  const nav = document.querySelector(".site-header nav");
+  const homeLink = nav.querySelector('a[href="./index.html"]');
+  nav.replaceChildren(homeLink);
+  pages.forEach((item) => {
+    const element = link(item.title, pageHref(item.slug));
+    if (page !== "home" && item.slug === slug) element.setAttribute("aria-current", "page");
+    nav.append(element);
+  });
+
   if (page === "home") renderHome(content);
-  if (page === "education") renderEducation(content);
-  if (page === "projects") renderProjects(content);
-  if (page === "research") renderResearch(content);
+  else renderSubpage(pages.get(slug), content.profile.name);
 };
 
 fetch(CONTENT_PATH, { cache: "no-cache" })

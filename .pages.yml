@@ -32,45 +32,62 @@ content:
         label: About paragraphs
         type: string
         list: true
-      - name: researchInterests
-        label: Research interests
+      - name: pages
+        label: Subpages
         type: object
         list: true
         fields:
-          - { name: name, label: Interest, type: string }
-      - name: publications
-        label: Publications
-        type: object
-        list: true
-        fields:
-          - { name: title, label: Title, type: string }
-          - { name: authors, label: Authors, type: string, required: false }
-          - { name: venue, label: Journal or venue, type: string, required: false }
-          - { name: year, label: Year, type: string, required: false }
-          - { name: summary, label: Short summary, type: text, required: false }
-          - { name: url, label: External link, type: string, required: false }
-          - { name: pdf, label: PDF, type: file, required: false }
-      - name: projects
-        label: Projects
-        type: object
-        list: true
-        fields:
-          - { name: title, label: Title, type: string }
-          - { name: period, label: Period, type: string, required: false }
-          - { name: description, label: Description, type: text, required: false }
-          - { name: url, label: Link, type: string, required: false }
-          - { name: image, label: Project image, type: image, required: false }
-          - { name: imageAlt, label: Image description, type: string, required: false }
-          - { name: file, label: Project PDF or file, type: file, required: false }
-      - name: education
-        label: Education
-        type: object
-        list: true
-        fields:
-          - { name: period, label: Period, type: string, required: false }
-          - { name: title, label: Degree, type: string }
-          - { name: organization, label: Institution, type: string, required: false }
-          - { name: description, label: Description, type: text, required: false }
+          - name: slug
+            label: URL name
+            description: Use unique lowercase letters, numbers, and hyphens. Keep education and projects to preserve their URLs.
+            type: string
+            pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'
+            required: true
+          - { name: title, label: Page title, type: string, required: true }
+          - name: layout
+            label: Layout
+            type: select
+            required: true
+            options:
+              values:
+                - { label: Timeline, value: timeline }
+                - { label: Heading levels, value: headings }
+          - name: attachments
+            label: Page attachments
+            type: object
+            list: true
+            required: false
+            fields: &attachment_fields
+              - { name: label, label: Link display name, type: string, required: true }
+              - { name: file, label: File, type: file, required: true }
+          - name: entries
+            label: Entries
+            type: object
+            list: true
+            required: false
+            fields:
+              - { name: title, label: Entry title, type: string, required: true }
+              - { name: period, label: Period (timeline only), type: string, required: false }
+              - name: level
+                label: Heading level (heading layout only)
+                type: select
+                required: false
+                options:
+                  values:
+                    - { label: Level 1, value: '1' }
+                    - { label: Level 2, value: '2' }
+                    - { label: Level 3, value: '3' }
+              - { name: organization, label: Organization, type: string, required: false }
+              - { name: description, label: Description, type: text, required: false }
+              - { name: url, label: Title link, type: string, required: false }
+              - { name: image, label: Image, type: image, required: false }
+              - { name: imageAlt, label: Image description, type: string, required: false }
+              - name: attachments
+                label: Entry attachments
+                type: object
+                list: true
+                required: false
+                fields: *attachment_fields
       - name: links
         label: Profile links
         type: object

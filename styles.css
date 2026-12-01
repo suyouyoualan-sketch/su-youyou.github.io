@@ -378,3 +378,25 @@ p {
     padding-block: 0;
   }
 }
+
+#page-attachments:not(:empty) {
+  margin-bottom: 1.5rem;
+}
+
+.heading-entry h1,
+.heading-entry h2,
+.heading-entry h3 {
+  margin-bottom: 0.6rem;
+}
+
+.heading-entry h1 {
+  font-size: 1.65rem;
+}
+
+.heading-entry h2 {
+  font-size: 1.25rem;
+}
+
+.heading-entry .record-description {
+  white-space: pre-line;
+}
