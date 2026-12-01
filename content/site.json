@@ -70,7 +70,7 @@
           ]
         },
         {
-          "title": "Undergraduate Research: Three Languages of Quantum Mechanics: a Mathematical Tour",
+          "title": "Three Languages of Quantum Mechanics: a Mathematical Tour",
           "period": "Sep 2025 -  Jul 2026",
           "level": "1",
           "organization": "Undergraduate Research Experience on Campus (URECA)",
@@ -89,6 +89,13 @@
               "file": "./assets/uploads/Projects--Quantum_Mechanics_from_First_Principle_and_Second_Quantization/[Poster]Second_Quantization.pdf"
             }
           ]
+        },
+        {
+          "title": "How to Gamble Efficiently: from Kelly's Criterion to Transient Information",
+          "period": "Aug 2026 - Present",
+          "level": "1",
+          "organization": "Undergraduate Research Experience on Campus (URECA)",
+          "description": "I review work on computational mechanics, information theory and quantum information theory. \n\nSpecifically, I look into how information-theoretic quantities behave when quantum processes are mixed, both classically and quantumly.\n\nThis work is supervised by Prof. Gu Mile."
         }
       ]
     }
