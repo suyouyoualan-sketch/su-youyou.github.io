@@ -397,6 +397,9 @@ p {
   font-size: 1.25rem;
 }
 
-.heading-entry .record-description {
+#about-content p,
+.headline,
+.record-description {
   white-space: pre-line;
+  overflow-wrap: anywhere;
 }

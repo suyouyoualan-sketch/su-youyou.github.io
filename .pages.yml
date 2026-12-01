@@ -30,7 +30,7 @@ content:
           - { name: cv, label: CV or résumé PDF, type: file, required: false }
       - name: about
         label: About paragraphs
-        type: string
+        type: text
         list: true
       - name: pages
         label: Subpages
