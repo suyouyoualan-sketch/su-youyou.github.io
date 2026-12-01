@@ -194,5 +194,5 @@ fetch(CONTENT_PATH, { cache: "no-cache" })
   .catch((error) => {
     console.error(error);
     const message = paragraph("The site content could not be loaded.", "load-error");
-    document.getElementById("content").prepend(message);
+    document.querySelector(".main-content").prepend(message);
   });

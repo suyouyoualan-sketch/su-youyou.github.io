@@ -117,7 +117,11 @@ main {
   flex: 1;
   min-height: 0;
   overflow-y: auto;
-  padding-inline: max(1.25rem, calc((100% - var(--width)) / 2));
+  overscroll-behavior-y: contain;
+  overflow-wrap: anywhere;
+}
+
+.main-content {
   padding-block: 3.75rem 5rem;
 }
 
@@ -246,6 +250,7 @@ p {
 
 .record-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2.25rem;
 }
 
@@ -347,12 +352,12 @@ p {
     gap: 0.25rem 0.9rem;
   }
 
-  main {
+  .main-content {
     padding-block: 2.75rem 4rem;
   }
 
   .record {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.2rem;
   }
 
@@ -378,13 +383,22 @@ p {
 }
 
 @media print {
+  body {
+    height: auto;
+    overflow: visible;
+  }
+
+  main {
+    overflow: visible;
+  }
+
   .site-header,
   .site-footer,
   .skip-link {
     display: none;
   }
 
-  main {
+  .main-content {
     padding-block: 0;
   }
 }

@@ -6,8 +6,8 @@
     <meta name="description" content="Su Youyou — researcher and independent scholar.">
     <title>Su Youyou</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./styles.css">
-    <script src="./app.js" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=scroll-layout-2">
+    <script src="./app.js?v=scroll-layout-2" defer></script>
   </head>
   <body data-page="home">
     <a class="skip-link" href="#content">Skip to content</a>
@@ -23,27 +23,29 @@
     </header>
 
     <main id="content" tabindex="0">
-      <section class="home-intro" aria-labelledby="profile-name">
-        <div>
-          <h1 id="profile-name" data-profile-name>Su Youyou</h1>
-          <p class="secondary-name" id="profile-name-secondary"></p>
-          <p class="role" id="profile-role"></p>
-          <p class="affiliation" id="profile-affiliation"></p>
-          <p class="headline" id="profile-headline"></p>
-        </div>
-        <img class="profile-photo" id="profile-photo" alt="" hidden>
-      </section>
+      <div class="container main-content">
+        <section class="home-intro" aria-labelledby="profile-name">
+          <div>
+            <h1 id="profile-name" data-profile-name>Su Youyou</h1>
+            <p class="secondary-name" id="profile-name-secondary"></p>
+            <p class="role" id="profile-role"></p>
+            <p class="affiliation" id="profile-affiliation"></p>
+            <p class="headline" id="profile-headline"></p>
+          </div>
+          <img class="profile-photo" id="profile-photo" alt="" hidden>
+        </section>
 
-      <section class="section" aria-labelledby="about-heading">
-        <h2 id="about-heading">About</h2>
-        <div id="about-content"></div>
-      </section>
+        <section class="section" aria-labelledby="about-heading">
+          <h2 id="about-heading">About</h2>
+          <div id="about-content"></div>
+        </section>
 
-      <section class="section" id="contact-section" aria-labelledby="contact-heading">
-        <h2 id="contact-heading">Contact</h2>
-        <dl class="details" id="contact-details"></dl>
-        <ul class="plain-list links" id="profile-links"></ul>
-      </section>
+        <section class="section" id="contact-section" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <dl class="details" id="contact-details"></dl>
+          <ul class="plain-list links" id="profile-links"></ul>
+        </section>
+      </div>
     </main>
 
     <footer class="site-footer">
