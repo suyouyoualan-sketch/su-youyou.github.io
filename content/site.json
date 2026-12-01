@@ -57,6 +57,7 @@
           "period": "Nov 2026",
           "level": "1",
           "organization": "MH3702/PH3409 - Geometric Methods in Mathematical Physics",
+          "description": "This is the course project for the course Geometric Methods. In this project, I reviewed the paper by Roger Brockett: \"Dynamical systems that sort lists, diagonalize matrices, and solve linear programming problems\". He invents a new method to diagonalize real symmetry matrices while preserving the spectrum. I reviewed the method and explained the mechanism using the language of differential geometry: the double-bracket flow is a gradient flow on the manifold of isospectral matrices, driving a matrix toward diagonalization while preserving its spectrum.",
           "attachments": [
             {
               "label": "Report",
