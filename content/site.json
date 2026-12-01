@@ -53,21 +53,17 @@
       "layout": "timeline",
       "entries": [
         {
-          "title": "[Report] Course Project: Double Bracket Flow",
+          "title": "Course Project: Double Bracket Flow",
           "period": "Nov 2026",
+          "level": "1",
+          "organization": "MH3702/PH3409 - Geometric Methods in Mathematical Physics",
           "attachments": [
             {
-              "label": "Project file",
+              "label": "Report",
               "file": "./assets/uploads/Project--Double_Bracket_Flow/[Report]_Double_Bracket_Flow.pdf"
-            }
-          ]
-        },
-        {
-          "title": "[Slides] Course Project: Double Bracket Flow",
-          "period": "Nov 2026",
-          "attachments": [
+            },
             {
-              "label": "Project file",
+              "label": "Slides",
               "file": "./assets/uploads/Project--Double_Bracket_Flow/[Slides]_Double_Bracket_Flow.pdf"
             }
           ]
