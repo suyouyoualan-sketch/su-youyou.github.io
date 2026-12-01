@@ -57,7 +57,7 @@
           "period": "Nov 2026",
           "level": "1",
           "organization": "MH3702/PH3409 - Geometric Methods in Mathematical Physics",
-          "description": "This is the course project for the course Geometric Methods. In this project, I reviewed the paper by Roger Brockett: \"Dynamical systems that sort lists, diagonalize matrices, and solve linear programming problems\". He invents a new method to diagonalize real symmetry matrices while preserving the spectrum. I reviewed the method and explained the mechanism using the language of differential geometry: the double-bracket flow is a gradient flow on the manifold of isospectral matrices, driving a matrix toward diagonalization while preserving its spectrum.",
+          "description": "This is the course project for the course Geometric Methods. \n\nIn this project, I reviewed the paper by Roger Brockett: \"Dynamical systems that sort lists, diagonalize matrices, and solve linear programming problems\". He invents a new method to diagonalize real symmetry matrices while preserving the spectrum. \n\nI reviewed the method and explained the mechanism using the language of differential geometry: the double-bracket flow is a gradient flow on the manifold of isospectral matrices, driving a matrix toward diagonalization while preserving its spectrum.",
           "attachments": [
             {
               "label": "Report",
@@ -74,6 +74,7 @@
           "period": "Sep 2025 -  Jul 2026",
           "level": "1",
           "organization": "Undergraduate Research Experience on Campus (URECA)",
+          "description": "This is my first undergraduate project. It is a review on quantum mechanics. \n\nI first looked into the three different formalism of quantum mechanics: Schrodinger's picture, Heisenberg's picture and path integral picture. Then, I moved to multiparticle quantum mechanics and reviewed second quantization.\n\nThis work is supervised by Assoc. Prof. Francois Gay-Balmaz.",
           "attachments": [
             {
               "label": "[Report] Three Languages of Quantum Mechanics",
