@@ -51,7 +51,13 @@
           "period": "Aug 2026 - Present",
           "level": "1",
           "organization": "Undergraduate Research Experience on Campus (URECA)",
-          "description": "I review work on computational mechanics, information theory and quantum information theory. \n\nSpecifically, I look into how information-theoretic quantities behave when quantum processes are mixed, both classically and quantumly.\n\nThis work is supervised by Prof. Gu Mile and Dr. Graeme Berke."
+          "description": "I review work on computational mechanics, information theory and quantum information theory. \n\nSpecifically, I look into how information-theoretic quantities behave when quantum processes are mixed, both classically and quantumly.\n\nThis work is supervised by Prof. Gu Mile and Dr. Graeme Berke.",
+          "attachments": [
+            {
+              "label": "Recent Progress",
+              "file": "./assets/uploads/How_to_Gamble_Efficiently__From_Kelly_s_Criterion_to_Transient_Information.pdf"
+            }
+          ]
         },
         {
           "title": "Course Project: Double Bracket Flow",
