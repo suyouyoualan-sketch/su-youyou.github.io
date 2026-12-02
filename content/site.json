@@ -115,7 +115,8 @@
         {
           "title": "Test",
           "period": "2 Dec 2026",
-          "level": "1"
+          "level": "1",
+          "description": "Test paragraph 1.\n\nTest paragraph 2.\n\nTest paragraph 3."
         }
       ]
     }
