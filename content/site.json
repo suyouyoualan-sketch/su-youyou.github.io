@@ -54,7 +54,7 @@
           "description": "I review work on computational mechanics, information theory and quantum information theory. \n\nSpecifically, I look into how information-theoretic quantities behave when quantum processes are mixed, both classically and quantumly.\n\nThis work is supervised by Prof. Gu Mile and Dr. Graeme Berke.",
           "attachments": [
             {
-              "label": "Recent Progress",
+              "label": "[Slides] Recent Progress",
               "file": "./assets/uploads/How_to_Gamble_Efficiently__From_Kelly_s_Criterion_to_Transient_Information.pdf"
             }
           ]
@@ -67,11 +67,11 @@
           "description": "This is the course project for the course Geometric Methods. \n\nIn this project, I reviewed the paper by Roger Brockett: \"Dynamical systems that sort lists, diagonalize matrices, and solve linear programming problems\". He invents a new method to diagonalize real symmetry matrices while preserving the spectrum. \n\nI reviewed the method and explained the mechanism using the language of differential geometry: the double-bracket flow is a gradient flow on the manifold of isospectral matrices, driving a matrix toward diagonalization while preserving its spectrum.",
           "attachments": [
             {
-              "label": "Report",
+              "label": "[Report]",
               "file": "./assets/uploads/Project--Double_Bracket_Flow/[Report]_Double_Bracket_Flow.pdf"
             },
             {
-              "label": "Slides",
+              "label": "[Slides]",
               "file": "./assets/uploads/Project--Double_Bracket_Flow/[Slides]_Double_Bracket_Flow.pdf"
             }
           ]
