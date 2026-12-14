@@ -113,10 +113,10 @@
       "layout": "timeline",
       "entries": [
         {
-          "title": "Test",
-          "period": "2 Dec 2026",
+          "title": "Looking for PhD position!",
+          "period": "Present",
           "level": "1",
-          "description": "Test paragraph 1.\n\nTest paragraph 2.\n\nTest paragraph 3."
+          "description": "I am looking for PhD position potentially in quantum information."
         }
       ]
     }
