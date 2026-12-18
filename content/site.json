@@ -117,6 +117,12 @@
           "period": "Present",
           "level": "1",
           "description": "I am looking for PhD position potentially in quantum information in 2028 fall."
+        },
+        {
+          "title": "Thoughts about research in the era of AI",
+          "period": "18 Dec 2026",
+          "level": "1",
+          "description": "This topic does not look new, but there hasn't been a perfect answer to it. AI has been developing for decades, but only entered our life for, at most, three four year, and people are not ready for this. There has been saying that senior mathematicians has been opposing against AI because it is taking their jobs, but I have always been optimistic about AI: I finished my high school before AI, which trained my logical thinking in the old-school way, and now I am starting my research training in the AI era, leaving me enough time to adapt to this new tool. I would say, AI enters my life in a perfect timing.\n\nBut the question remains: how should I deal with AI? Up till now, I have two research experiences. The first is more like a supervised study, while the second is solving open problems. During the first one, I find reading books more effective than simply prompting AI whatever I don't understand. In this case, AI is like a teacher. In the second research experience, I tried this way of using AI: have an idea, share with AI, AI try to give a proof. But problems soon arise. Since I am just a junior researcher, I don't usually have many technical tools. The answer given by AI is usually out of my grasp, and I soon get lost in the details.\n\nIn this sense, it seems that junior researchers would still need to build their own knowledge foundation before working well with AI."
         }
       ]
     }
